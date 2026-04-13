@@ -1,0 +1,14 @@
+build/
+dist/
+_internal/
+__pycache__/
+*.pyc
+*.png
+*.xml
+*.log
+小说输出/
+adb_standalone/
+novel_ocr.py
+novel_ocr_test_*
+novel_test*.png
+novel_ui_*.xml
